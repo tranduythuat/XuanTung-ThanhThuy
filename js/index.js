@@ -56,7 +56,7 @@ async function handleFormSubmit(e) {
         },
     });
 
-    const url = "?sheet=confirm";
+    const url = "https://script.google.com/macros/s/AKfycbw6JInlXxVOgMDbvzLIV0orMydHcJyA9z9Gs_4IuTzOF7Se6TU42NK4C4tfx32JGkNV9w/exec?sheet=confirm";
 
     try {
         const res = await fetch(url, {
